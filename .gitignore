@@ -1,0 +1,6 @@
+# Ignore raw data files
+data/retail-orders.zip
+
+# Ignore Jupyter Notebook checkpoints
+data/.ipynb_checkpoints/
+.ipynb_checkpoints/

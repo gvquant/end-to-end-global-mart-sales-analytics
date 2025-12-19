@@ -18,9 +18,9 @@ CREATE TABLE orders (
     cost_price int, 
     list_price int, 
     quantity int,
-	discount_percent decimal(7, 2), 
-    selling_price decimal(7, 2), 
-    profit_loss decimal(7, 2)
+	discount_percent decimal(10, 2), 
+    total_sale_price decimal(10, 2), 
+    total_profit_loss decimal(10, 2)
 );
 
 -- Data
